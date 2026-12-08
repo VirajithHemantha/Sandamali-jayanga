@@ -134,7 +134,7 @@ export const RSVPForm: React.FC = () => {
               kindly respond
             </motion.p>
           </div>
-          <SkyOrnament label="By December 20, 2026" className="mt-2" />
+          <SkyOrnament label="By January 1, 2027" className="mt-2" />
           <p className="text-sm md:text-base text-ink font-serif italic mt-6 max-w-xl px-4 leading-relaxed">
             Where forever begins, and we’d love for you to be there. Please let us know if you'll be joining us on our special day.
           </p>
