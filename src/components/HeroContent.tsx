@@ -236,7 +236,7 @@ export const HeroContent: React.FC = () => {
                 animate={{ opacity: 1, x: 0, filter: 'blur(0px)' }}
                 transition={{ duration: 1.6, delay: 1.8, ease: 'easeOut' }}
               >
-                Nethmi
+                Sandamali
               </motion.h1>
               <motion.span
                 className="font-names text-4xl sm:text-5xl text-[#C9A54C] leading-none -my-2 drop-shadow-[0_2px_6px_rgba(201,165,76,0.5)]"
@@ -252,7 +252,7 @@ export const HeroContent: React.FC = () => {
                 animate={{ opacity: 1, x: 0, filter: 'blur(0px)' }}
                 transition={{ duration: 1.6, delay: 2.1, ease: 'easeOut' }}
               >
-                Ravindu
+                Jayanga
               </motion.h1>
             </div>
 
@@ -266,13 +266,13 @@ export const HeroContent: React.FC = () => {
                 <span className="text-[10px] sm:text-xs tracking-[0.25em] uppercase border-y border-[#5b9bd5]/50 py-1.5 w-20 sm:w-24">Wednesday</span>
                 <span className="flex flex-col items-center leading-none">
                   <span className="text-[9px] sm:text-[10px] tracking-[0.3em] uppercase text-[#2f6aa3]">January</span>
-                  <span className="text-4xl sm:text-5xl my-0.5">20</span>
+                  <span className="text-4xl sm:text-5xl my-0.5">27</span>
                   <span className="text-[9px] sm:text-[10px] tracking-[0.3em] text-[#2f6aa3]">2027</span>
                 </span>
-                <span className="text-[10px] sm:text-xs tracking-[0.25em] uppercase border-y border-[#5b9bd5]/50 py-1.5 w-20 sm:w-24">08:15 AM</span>
+                <span className="text-[10px] sm:text-xs tracking-[0.25em] uppercase border-y border-[#5b9bd5]/50 py-1.5 w-20 sm:w-24">08:30 AM</span>
               </div>
               <p className="mt-5 text-[10px] sm:text-xs tracking-[0.3em] uppercase text-ink leading-relaxed">
-                The Regent Ballroom<br />Earl's Regency · Kandy
+                Lotus Banquet<br />Godagama Reach Hotel · Homagama
               </p>
             </motion.div>
           </div>

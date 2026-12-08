@@ -68,11 +68,11 @@ export const HappyCouple: React.FC = () => {
           viewport={{ once: true }}
           transition={{ duration: 1 }}
         >
-          <Medallion image="/sky/groom-sample.webp" alt="The groom" flower={1} />
+          <Medallion image="/sky/groom-portrait.webp" alt="Jayanga, the groom" flower={1} />
           <Person
-            name="Ravindu"
+            name="Jayanga"
             role="The Groom"
-            parents={<>Son of Mr. Sunil Perera &amp;<br className="hidden sm:block" /> Mrs. Kamala Perera</>}
+            parents={<>Son of Mr. B.H. Rathnasena &amp;<br className="hidden sm:block" /> Mrs. N.H. Baddrani</>}
           />
         </motion.div>
 
@@ -84,11 +84,11 @@ export const HappyCouple: React.FC = () => {
           transition={{ duration: 1 }}
         >
           <Person
-            name="Nethmi"
+            name="Sandamali"
             role="The Bride"
-            parents={<>Daughter of Mr. Ajith Fernando &amp;<br className="hidden sm:block" /> Mrs. Dilani Fernando</>}
+            parents={<>Daughter of Mr. D.A. Kulasiri &amp;<br className="hidden sm:block" /> Mrs. W. Sumanawathi</>}
           />
-          <Medallion image="/sky/bride-sample.webp" alt="The bride" flower={2} />
+          <Medallion image="/sky/bride-portrait.webp" alt="Sandamali, the bride" flower={2} />
         </motion.div>
       </div>
     </section>

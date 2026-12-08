@@ -46,15 +46,15 @@ export const Footer: React.FC = () => {
             <h3 className="text-sm font-sans font-semibold text-[#8ec3ec] uppercase tracking-[0.2em]">Wedding Details</h3>
             <div className="w-8 h-[1px] bg-[#8ec3ec]/50" />
             <div className="space-y-3 text-white/70 tracking-[0.1em] text-sm">
-              <p>Wednesday, 20th January 2027</p>
-              <p>The Regent Ballroom, Earl's Regency, Kandy</p>
-              <p className="text-[#cfe5f7] italic mt-4 font-serif tracking-widest text-xs">#Nethmi&amp;Ravindu2027</p>
+              <p>Wednesday, 27th January 2027</p>
+              <p>Lotus Banquet, Godagama Reach Hotel, Homagama</p>
+              <p className="text-[#cfe5f7] italic mt-4 font-serif tracking-widest text-xs">#Sandamali&amp;Jayanga2027</p>
             </div>
           </div>
         </div>
 
         <div className="mt-16 pt-8 border-t border-white/10 text-center flex flex-col items-center">
-          <p className="text-[#8ec3ec]/80 text-[10px] md:text-xs tracking-[0.2em] uppercase">© 2027 Nethmi &amp; Ravindu's Wedding</p>
+          <p className="text-[#8ec3ec]/80 text-[10px] md:text-xs tracking-[0.2em] uppercase">© 2027 Sandamali &amp; Jayanga's Wedding</p>
           <p className="text-white/40 text-[10px] mt-4 tracking-[0.1em]">
             Want a beautiful wedding website like this? Create yours with{' '}
             <a target="_blank" rel="noreferrer" className="text-[#8ec3ec] hover:text-white transition-colors underline underline-offset-2" href="https://wa.me/94707819074">

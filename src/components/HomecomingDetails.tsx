@@ -4,9 +4,8 @@ import { MapPin, CalendarHeart, Clock } from 'lucide-react';
 import { Bloom, SkyHeading, SkyOrnament } from './SkyDecor';
 
 const timeline = [
-  { time: '08:15 AM', label: 'Guest Arrivals' },
-  { time: '09:15 AM', label: 'Poruwa Ceremony' },
-  { time: '03:30 PM', label: 'Going Away' },
+  { time: '08:30 AM', label: 'Celebration Begins' },
+  { time: '04:00 PM', label: 'Celebration Ends' },
 ];
 
 export const HomecomingDetails: React.FC = () => {
@@ -47,7 +46,7 @@ export const HomecomingDetails: React.FC = () => {
 
           <CalendarHeart className="w-9 h-9 text-[#2f6aa3] mb-3" strokeWidth={1.2} />
           <p className="text-[11px] md:text-xs text-[#5b9bd5] tracking-[0.4em] uppercase font-medium">Wednesday</p>
-          <p className="font-serif text-[#1b3f66] text-5xl md:text-6xl my-1">20</p>
+          <p className="font-serif text-[#1b3f66] text-5xl md:text-6xl my-1">27</p>
           <p className="text-sm md:text-base font-serif text-[#2f6aa3] tracking-[0.3em] uppercase mb-10">January 2027</p>
 
           <h3 className="font-script text-sky-shimmer text-4xl md:text-5xl mb-6">Wedding Timeline</h3>
@@ -75,10 +74,11 @@ export const HomecomingDetails: React.FC = () => {
           </div>
 
           <MapPin className="w-7 h-7 text-[#2f6aa3] mb-2" strokeWidth={1.2} />
-          <p className="text-xl md:text-2xl font-serif text-[#1b3f66]">The Regent Ballroom</p>
-          <p className="text-[11px] md:text-sm text-[#2f6aa3] tracking-[0.25em] uppercase mt-1 mb-5">Earl's Regency, Kandy</p>
+          <p className="text-xl md:text-2xl font-serif text-[#1b3f66]">Lotus Banquet</p>
+          <p className="text-[11px] md:text-sm text-[#2f6aa3] tracking-[0.25em] uppercase mt-1">Godagama Reach Hotel</p>
+          <p className="text-[11px] md:text-sm text-ink/80 tracking-[0.15em] mt-1 mb-5">Padukka Road, Godagama, Homagama</p>
           <a
-            href="https://www.google.com/maps/search/?api=1&query=Earl's+Regency+Hotel+Kandy"
+            href="https://maps.google.com/maps?rlz=1C5CHFA_enLK1107LK1107&mstk=AUtExfAMqgSg3AJLYj9Djgh518AfCoK2gkSM8-Rp_p0T2fuOJkBNTuWMqmLXsnYGVkFNsGK44nUYr6ehRHEZ3qZhuMcY3Y9ed_5bDA-V0Wc6tCn8l7RTze_ASIwjH7LLIz-nYZA&hl=en&pvq=Cg0vZy8xMWZ4eG00MmRiEhwQARoHCOoPEAsYHSAAKAEwAjgKkAEBoAEAqAEBShRHb2RhZ2FtYSBSZWFjaCBIb3RlbIABAZABAQ&fvr=1&vet=10CAAQoqAOahcKEwjIlYD0tsCYAxUAAAAAHQAAAAAQHg..i&cs=1&um=1&ie=UTF-8&fb=1&gl=lk&sa=X&ftid=0x3ae252463c442e33:0xd521eadacd34048c"
             target="_blank"
             rel="noopener noreferrer"
             className="btn-sky inline-flex items-center gap-2 px-8 py-3 rounded-full"

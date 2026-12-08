@@ -30,7 +30,7 @@ export default function App() {
   const [isMusicPlaying, setIsMusicPlaying] = useState(false);
   const audioRef = useRef<HTMLAudioElement | null>(null);
 
-  const weddingDate = new Date('2027-01-20T08:15:00+05:30');
+  const weddingDate = new Date('2027-01-27T08:30:00+05:30');
 
   const startMusic = () => {
     if (audioRef.current && !isMusicPlaying) {
@@ -76,7 +76,7 @@ export default function App() {
       {/* Background Music */}
       <audio
         ref={audioRef}
-        src="/paulyudin-wedding-485932.mp3"
+        src="/wedding-song.mp3"
         loop
         autoPlay
         onPlay={() => setIsMusicPlaying(true)}
