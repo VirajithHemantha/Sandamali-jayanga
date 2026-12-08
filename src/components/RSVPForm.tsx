@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { submitToGoogleSheet } from '../googleSheets';
+import { getGuestFromUrl } from '../weddingConfig';
 import { Calendar, Phone } from 'lucide-react';
 import { motion } from 'motion/react';
 import { Bloom, SkyOrnament } from './SkyDecor';
@@ -15,7 +16,7 @@ const Chevron = () => (
 );
 
 export const RSVPForm: React.FC = () => {
-  const [name, setName] = useState('');
+  const [name, setName] = useState(getGuestFromUrl);
   const [attending, setAttending] = useState('');
   const [guestCount, setGuestCount] = useState('1');
   const [message, setMessage] = useState('');

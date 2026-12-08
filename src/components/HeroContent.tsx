@@ -2,6 +2,7 @@ import React, { useMemo, useRef } from 'react';
 import { motion, useScroll, useTransform } from 'motion/react';
 import { ChevronDown } from 'lucide-react';
 import { SkyOrnament } from './SkyDecor';
+import { getGuestFromUrl } from '../weddingConfig';
 
 /**
  * Hero built from layers of the "download (7)" watercolour:
@@ -82,31 +83,7 @@ const Sparkles: React.FC = () => {
 };
 
 export const HeroContent: React.FC = () => {
-  const searchParams = new URLSearchParams(window.location.search);
-  const prefix = searchParams.get('prefix');
-  const name = searchParams.get('name');
-
-  const getDisplayName = (p: string, n: string) => {
-    const trimmedName = n.trim();
-    if (!trimmedName) return '';
-    switch (p) {
-      case 'Mr.': return `Mr. ${trimmedName}`;
-      case 'Mrs.': return `Mrs. ${trimmedName}`;
-      case 'Miss': return `Miss ${trimmedName}`;
-      case 'Mr. & Mrs.': return `Mr. & Mrs. ${trimmedName}`;
-      case 'Family': return `${trimmedName} and Family`;
-      case 'Dear': return trimmedName;
-      default: return p ? `${p} ${trimmedName}` : trimmedName;
-    }
-  };
-
-  let guestNameString = '';
-  const pathname = window.location.pathname.slice(1);
-  if (pathname && pathname !== 'admin') {
-    guestNameString = getDisplayName(prefix || '', decodeURIComponent(pathname));
-  } else if (prefix || name) {
-    guestNameString = getDisplayName(prefix || '', name || '');
-  }
+  const guestNameString = getGuestFromUrl();
 
   // Parallax: garland lifts away, meadow sinks, content drifts slower
   const ref = useRef<HTMLElement>(null);
@@ -173,6 +150,7 @@ export const HeroContent: React.FC = () => {
           >
             <p className="text-[10px] sm:text-xs uppercase tracking-[0.3em] font-sans text-[#2f6aa3]">We cordially invite</p>
             <p className="font-serif text-xl sm:text-3xl text-[#1b3f66]">{guestNameString}</p>
+            <p className="text-[11px] sm:text-sm font-serif italic text-[#2f6aa3] mt-0.5">to celebrate our special day with us</p>
           </motion.div>
         )}
 

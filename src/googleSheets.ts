@@ -2,7 +2,8 @@ type SheetName = 'rsvp' | 'wishes';
 
 type SheetPayload = Record<string, string | number>;
 
-const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbymVLg4zPpxa5aQhBE3BZ8DpW6XG0_jcxeJBTtqp1aKWtgdY71KAprLTS2xfy7IB0zy/exec";
+// Apps Script web app (code.gs) that writes RSVPs and wishes to the Google Sheet.
+const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxAWIZbb9-ChVaVi1ei7Xx3TmmDXcKobrsThLO7RNjzuFg1y_nvnmUXwaI-EFvuxOvctg/exec";
 
 export async function submitToGoogleSheet(sheet: SheetName, payload: SheetPayload): Promise<void> {
   if (!GOOGLE_SCRIPT_URL) {
