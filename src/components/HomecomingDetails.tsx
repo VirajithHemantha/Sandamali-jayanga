@@ -5,6 +5,7 @@ import { Bloom, SkyHeading, SkyOrnament } from './SkyDecor';
 
 const timeline = [
   { time: '08:30 AM', label: 'Celebration Begins' },
+  { time: '09:30 AM', label: 'Poruwa Ceremony' },
   { time: '04:00 PM', label: 'Celebration Ends' },
 ];
 

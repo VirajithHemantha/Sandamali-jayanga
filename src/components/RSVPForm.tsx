@@ -140,8 +140,8 @@ export const RSVPForm: React.FC = () => {
           </p>
           <div className="mt-6 flex flex-col sm:flex-row items-center gap-3 sm:gap-6">
             {[
-              { n: 'Jayanga', t: '0771234567', tel: '+94771234567' },
-              { n: 'Sandamali', t: '0777654321', tel: '+94777654321' },
+              { n: 'Jayanga', t: '0772110424', tel: '+94772110424' },
+              { n: 'Sandamali', t: '0712055277', tel: '+94712055277' },
             ].map((c) => (
               <a
                 key={c.n}
